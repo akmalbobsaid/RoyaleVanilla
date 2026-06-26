@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Process &amp; Quality | PT Royale Vanilla Indonesia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=EB+Garamond:wght@500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f2f1ec",
+                    "secondary-container": "#ffd880",
+                    "inverse-primary": "#abcebf",
+                    "primary-fixed-dim": "#abcebf",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#052100",
+                    "tertiary": "#052200",
+                    "on-tertiary": "#ffffff",
+                    "outline": "#717974",
+                    "on-background": "#1b1c19",
+                    "on-secondary-container": "#795d0f",
+                    "tertiary-container": "#113903",
+                    "surface-bright": "#fbf9f4",
+                    "tertiary-fixed-dim": "#a4d48d",
+                    "on-surface-variant": "#414845",
+                    "on-primary-fixed": "#002117",
+                    "primary": "#002118",
+                    "surface-variant": "#e4e2dd",
+                    "surface": "#fbf9f4",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#446558",
+                    "on-secondary-fixed-variant": "#5a4300",
+                    "inverse-surface": "#30312e",
+                    "secondary-fixed": "#ffdf9a",
+                    "on-secondary-fixed": "#251a00",
+                    "primary-container": "#16372c",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e4e2dd",
+                    "outline-variant": "#c1c8c3",
+                    "surface-container": "#f0eee9",
+                    "tertiary-fixed": "#bff0a6",
+                    "surface-container-high": "#eae8e3",
+                    "on-tertiary-container": "#77a563",
+                    "secondary": "#765a0b",
+                    "primary-fixed": "#c6ebda",
+                    "on-surface": "#1b1c19",
+                    "on-primary-container": "#7ea192",
+                    "surface-container-low": "#f5f3ee",
+                    "on-tertiary-fixed-variant": "#275018",
+                    "surface-dim": "#dbdad5",
+                    "secondary-fixed-dim": "#e7c26c",
+                    "background": "#fbf9f4",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#2c4d41",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-gap": "120px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "data-mono": ["Inter"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-sm": ["EB Garamond"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "data-mono": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .quality-certificate:hover {
+            filter: grayscale(0%);
+        }
+        .quality-certificate {
+            filter: grayscale(100%);
+            transition: filter 0.5s ease;
+        }
+        .step-line::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            bottom: 0;
+            left: 15px;
+            width: 1px;
+            background: rgba(22, 55, 44, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface border-b border-primary/10 px-margin-desktop py-4">
+<div class="max-w-container-max mx-auto flex justify-between items-center">
+<a class="font-headline-sm text-headline-sm font-bold text-primary" href="#">PT Royale Vanilla</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Products</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">About</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="#">Quality</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Process</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Gallery</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Insights</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-label-caps text-label-caps hover:opacity-80 transition-opacity">
+                Request Quote
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-32 pb-24 md:pt-48 md:pb-40 px-margin-desktop bg-surface-container-low overflow-hidden">
+<div class="max-w-container-max mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">Standards of Excellence</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-8 max-w-xl">From Soil to Science: Our Ethical Pipeline.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-12">PT Royale Vanilla bridges the gap between Indonesian heritage farming and international food safety standards. We manage every touchpoint to ensure chemical purity and aromatic intensity.</p>
+<div class="flex flex-wrap gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">verified</span>
+<span class="font-label-caps text-label-caps">HACCP Certified</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">science</span>
+<span class="font-label-caps text-label-caps">Lab-Tested Vanillin</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">eco</span>
+<span class="font-label-caps text-label-caps">Organic Traceability</span>
+</div>
+</div>
+</div>
+<div class="relative mt-12 lg:mt-0">
+<div class="aspect-[4/5] bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A documentary-style, high-contrast macro photograph of a master grader's hands carefully inspecting long, dark, oily vanilla beans against a minimalist white laboratory surface. The lighting is soft and professional, highlighting the rich texture of the beans. The overall aesthetic is scientific minimalism with deep forest green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIMvtdt55qK-SQom2HHfWodMBE_sp2H676ofhznAZ9yRZC98flflyWUxm9Mlqh8pDilRRzHe3Om3zqB4S6trLojM08YoYoNSS3OjKbmUKpOMST8Na2AKKkwrU1iLXrMqW44VL0vtesgz8UTxYm77gihOBWQmIO5qBAbFsrvTqYA0Pzt4ZDHvr7B81Wpcez6tY7KHrVGcKrLYhlXp4oXwo2gpOCtkXEOavcVX88sDoxbCwV9LXIi1FdCUS7GEEpP3zsFTmogVhhZLUi"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-primary p-8 text-on-primary max-w-xs hidden md:block">
+<p class="font-headline-sm text-headline-sm mb-2">2.2%+</p>
+<p class="font-label-caps text-label-caps opacity-70">Average Vanillin Content per Batch</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Traceability Section: Bento Grid -->
+<section class="py-section-gap px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-gutter">
+<div class="max-w-2xl">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Uncompromising Traceability</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Every pod tells a story. Through our proprietary QR-based tracking system, we map each batch back to its original plantation in Papua, Java, or Bali.</p>
+</div>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary hover:opacity-70 transition-opacity" href="#">Download Traceability Report</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 grid-rows-2 gap-gutter h-auto md:h-[600px]">
+<div class="md:col-span-4 md:row-span-2 relative overflow-hidden bg-surface-container-high group">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A vertical documentary shot of a lush Indonesian vanilla plantation at dawn. Sunbeams pierce through deep green canopy foliage, illuminating the delicate vanilla orchids climbing wooden posts. The mood is serene and authentic, emphasizing the natural origin of the product in a high-end editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaqqSYT04ednqROSwu_BKuewue75nI1IJH8bAnwsVVcj3fdFwqT_2q_3c0xfjjKJPYkCQSYigX2GEoN3h9t_lV8qggQuY1WUdiT2KDkgZHhoqgqrRWY-3F0HMVZHaozF-u9FI9dxMrIcMWYGshY4K7dtAaGUgYskqXEPc-vDRTjdyMPKID0nMXMDFpkOhiSEK0UegIYZXB2oycVj9rHjP-RTz9DxEhFZy8pZdSF1eYf-y7JvSZ_jAR6mHx2tx7Nrfnt_pU4xw20V5i"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-8">
+<span class="font-label-caps text-label-caps text-on-primary opacity-70 mb-2">The Source</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">V. Planifolia Estates</h3>
+</div>
+</div>
+<div class="md:col-span-8 md:row-span-1 bg-surface-container p-12 flex flex-col justify-center">
+<div class="flex items-start gap-8">
+<div class="w-16 h-16 bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary-container text-4xl">qr_code_2</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4">Batch Identity Protocol</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Each kilo of Royale Vanilla is assigned a unique batch ID. This ID links to our database containing harvest date, curing location, and moisture stabilization metrics.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 md:row-span-1 bg-primary text-on-primary p-12">
+<h3 class="font-headline-sm text-headline-sm mb-4">Zero-Leak Supply</h3>
+<p class="font-body-md text-body-md opacity-80">Our vertically integrated supply chain eliminates middlemen, ensuring that farmers receive fair trade wages and our clients receive unadulterated quality.</p>
+</div>
+<div class="md:col-span-4 md:row-span-1 bg-surface-container-lowest border border-primary/5 p-12 flex flex-col justify-between">
+<span class="material-symbols-outlined text-secondary text-5xl">location_on</span>
+<div>
+<p class="font-label-caps text-label-caps text-secondary mb-2">Regional Hubs</p>
+<p class="font-body-md text-body-md text-on-surface">Centralized collection points for quality sorting.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section: Vertical Timeline -->
+<section class="py-section-gap px-margin-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-8">The Traditional Curing Method</h2>
+<div class="space-y-12 relative">
+<!-- Step 1 -->
+<div class="flex gap-8 relative step-line">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-label-caps text-[10px] shrink-0 z-10">01</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary mb-2">Harvesting &amp; Selection</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Only beans that have reached full physiological maturity are hand-picked to ensure maximum vanillin precursors.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex gap-8 relative step-line">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-label-caps text-[10px] shrink-0 z-10">02</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary mb-2">Killing (Killing the Vegetative Life)</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">A brief immersion in hot water (65°C) stops the growth processes and initiates the enzymatic reactions that develop aroma.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex gap-8 relative step-line">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-label-caps text-[10px] shrink-0 z-10">03</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary mb-2">Sweating &amp; Slow Drying</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">The beans are wrapped in wool blankets and kept in wooden boxes to sweat, followed by weeks of alternating sun and shade drying.</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="flex gap-8">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-label-caps text-[10px] shrink-0 z-10">04</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-secondary mb-2">Conditioning (Affined)</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">The final maturation phase takes 2–3 months in wax-paper lined chests, where the flavor profile deepens and stabilizes.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-[3/4] bg-surface-container-highest overflow-hidden mt-12">
+<img class="w-full h-full object-cover" data-alt="A documentary-style photo of rows of dark vanilla beans drying on wooden racks in a shaded, well-ventilated Indonesian curing facility. The morning light highlights the oily sheen of the beans. Professional composition emphasizing order and traditional craft." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSkp7OTbdEBrV6DzsNHCokKpxuy8vXU1ibuYg5iFKcTxF9G9iowTdiKm3vQwkdIiYRJMqhJla3vP1Y7E7MRJXPMsljd_StYYx244SjyIPAG2afv86mJhiX12w6ZZhTuSBHT4VngG3adpUi8YbH5LM-JbzfHBCOYba7_6qNVPd0M7geV9PplF8rreF_yR7xkftIYfkZctTRKBeh3zlykQaLp_mJi5ZAF7lu7z3_rHSzwqDDWV0gdGevWyEmOTFTdAIc0mWMAY0qOLUU"/>
+</div>
+<div class="aspect-[3/4] bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up of a worker's hands wrapping dark vanilla beans in thick wool blankets inside a traditional wooden box. The image is warm and textured, showcasing the 'sweating' process of vanilla curing. Scientific minimalism aesthetic with soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAicBuzLFTpsuBLSfC9NbWghnklWgVEJlWqVyul6Gu7ksyF85TdrLnYkcxarsUs_G6PcnXBt_0uE1XVfE32VnIr1WIGqLkxFQ7wKYXhIvZ2pKuEgMBclJ3M_Rrsb38CZqsbkFVQAVQgmwN0Ed3TYwOEHkz9d5FGq8mEiSHae7YEE99Ghc9nQdyQEPbkPhBi4JMwcqAUS6eg3oCo0gdQTjkR1Eztbv6lSK6wCQ2kk7ktH-5CaTXfu7GckyJ6wTPWYzRxjj7vI7TRcqtu"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Quality Standards: Data Cards -->
+<section class="py-section-gap px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Laboratory Benchmarks</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Our QC lab monitors three primary indicators for every batch before international export.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest border border-primary/5 p-1 px-1">
+<div class="aspect-video bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A high-end laboratory setting with a technician using a digital moisture analyzer on a single vanilla bean. The environment is sterile and professional, with a focus on precision instruments and a clean white color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaj93nlVGPWb1h63j9e7TPh3Hf26L4rNbEQyL5yxNVNgNSWnXdr59CbcFqsKeY6QE9ssGc0uLE7J66tiNaN-2JMyysG6bqAcLuJxyL33JUOdhR-2CHKTi00PEDF-0JEoqH8tEgSHo8rDVstUqTKvEPSuhokvkRCU_sof8VnIgO0UR1qw6fUhxS_gsKKYnBsvPc0ZcS6vYi22e8bhw99gz8BCqaeXRncUj3zsfvHlyS7E4vUOv6AIjKxLFuFwhM0vdoVrcRiy3KcD8a"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-6">
+<h3 class="font-headline-sm text-headline-sm text-primary">Moisture Test</h3>
+<span class="font-data-mono text-data-mono text-primary bg-primary-fixed px-3 py-1">Target: 25-33%</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">We utilize the Loss on Drying (LOD) method to ensure beans are stabilized against mold while retaining flexibility.</p>
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-label-caps text-label-caps">ISO 22000 Standard</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest border border-primary/5 p-1 px-1">
+<div class="aspect-video bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of a chromatography report screen showing high vanillin peaks, with a blurred vanilla bean in the foreground. Modern, scientific, and clean aesthetic using deep forest green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4t3myFwcqY4j5FtDhAe9Qy9fNDBflnbPoUNfZaQ9EaVb7R-ttDL2Ud_dWuQsbz_v9KpAjkOjaMN_Ioy6tV2J0kfEjDaKW8F5pgBUoq2wV4fetVPjgVbGdgq3xhXU0QbEK5SvAsPM1G3qeUh1NFOK4VVri8WMR6J8sfYQISlNVmBSb99Sovk_zJBU44T_29ActucaHJX-j4QWeLC5mXUSQFo2RWOm-6M_usCpZ1lZoNihHooTfTgqaoYqs3r5SKjdwKsiMQdWEX8Yb"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-6">
+<h3 class="font-headline-sm text-headline-sm text-primary">Vanillin Content</h3>
+<span class="font-data-mono text-data-mono text-primary bg-primary-fixed px-3 py-1">Min: 1.8%</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">HPLC analysis determines the exact percentage of natural vanillin, ensuring a premium flavor profile for industrial extracts.</p>
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined">science</span>
+<span class="font-label-caps text-label-caps">HPLC Verified</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest border border-primary/5 p-1 px-1">
+<div class="aspect-video bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A macro shot of vanilla beans being sorted on a bright white table. Each bean is perfectly aligned. The shot highlights the glossy surface and consistent length of the premium grade beans." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4JVjoFDsyCc7UoKGi93ayomDPgO1jPTChwvQuZfd-imk-RUm8gbPHOumhC6abeNftb-nXFMF3ck5_W3lKLjs_0_EXoqL_WtwzULsPVGyxhDlHprvosAiUfz07N0Ycgf9MIn2h9rlfEWxr1rZCC4WtPbV1c5_NvBoA7atRL-alGaMjm0aHW0wODzo_-Qkds9-tC-L_24CVxS6OnN8YFcfrJMUspW3EhyblQj5v4qggIAvFggAP0BLIaVH9shvuJvNAdC6huMVAyvD3"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-6">
+<h3 class="font-headline-sm text-headline-sm text-primary">Purity &amp; Grades</h3>
+<span class="font-data-mono text-data-mono text-primary bg-primary-fixed px-3 py-1">Grade A / Gourmet</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">Beans are hand-graded by length and appearance, free from splits, scars, or excessive dehydration marks.</p>
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined">workspace_premium</span>
+<span class="font-label-caps text-label-caps">Gourmet Certified</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Certification Wall -->
+<section class="py-24 px-margin-desktop bg-surface-container-highest border-t border-primary/5">
+<div class="max-w-container-max mx-auto text-center">
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-12">Globally Recognized Standards</p>
+<div class="flex flex-wrap justify-center items-center gap-16 md:gap-32">
+<div class="quality-certificate flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-5xl text-primary">verified_user</span>
+<span class="font-label-caps text-label-caps">ISO 9001:2015</span>
+</div>
+<div class="quality-certificate flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-5xl text-primary">health_and_safety</span>
+<span class="font-label-caps text-label-caps">HACCP</span>
+</div>
+<div class="quality-certificate flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-5xl text-primary">compost</span>
+<span class="font-label-caps text-label-caps">USDA Organic</span>
+</div>
+<div class="quality-certificate flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-5xl text-primary">language</span>
+<span class="font-label-caps text-label-caps">FDA Registered</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="py-section-gap px-margin-desktop relative overflow-hidden bg-primary">
+
+<div class="max-w-container-max mx-auto relative z-10 text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary mb-8">Secure Your Export Batch</h2>
+<p class="font-body-lg text-body-lg text-on-primary/70 mb-12 max-w-2xl mx-auto">Access our current inventory and request a Certificate of Analysis (COA) for our latest harvest.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-secondary-fixed text-on-secondary-fixed px-10 py-4 font-label-caps text-label-caps hover:bg-secondary-container transition-colors">Download Sample COA</button>
+<button class="border border-on-primary text-on-primary px-10 py-4 font-label-caps text-label-caps hover:bg-on-primary hover:text-primary transition-colors">Request Price List</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full mt-0 bg-primary text-on-primary py-12 px-margin-desktop">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-1">
+<h3 class="font-headline-sm text-headline-sm mb-6">PT Royale Vanilla</h3>
+<p class="font-body-md text-body-md opacity-70 mb-6">Indonesia's leading boutique exporter of high-vanillin beans and powders.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-secondary-fixed">Products</h4>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-on-primary transition-colors" href="#">Vanilla Beans</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-on-primary transition-colors" href="#">Vanilla Powder</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-on-primary transition-colors" href="#">Vanilla Extract</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-secondary-fixed">Resources</h4>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-on-primary transition-colors" href="#">TDS Downloads</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-on-primary transition-colors" href="#">COA Portal</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-on-primary transition-colors" href="#">Newsletter</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-secondary-fixed">Compliance</h4>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-on-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-on-primary transition-colors" href="#">Export Licenses</a>
+<div class="mt-4 flex gap-4">
+<span class="material-symbols-outlined">face_nod</span>
+<span class="material-symbols-outlined">share_reviews</span>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto pt-12 mt-12 border-t border-on-primary/10 text-center">
+<p class="font-body-md text-body-md opacity-50">© 2024 PT Royale Vanilla Indonesia. All Rights Reserved.</p>
+</div>
+</footer>
+<script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+
+        // Simple smooth scrolling for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>

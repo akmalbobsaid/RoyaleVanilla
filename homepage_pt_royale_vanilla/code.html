@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PT Royale Vanilla | Premium Indonesian Vanilla Export</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f2f1ec",
+                    "secondary-container": "#ffd880",
+                    "inverse-primary": "#abcebf",
+                    "primary-fixed-dim": "#abcebf",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#052100",
+                    "tertiary": "#052200",
+                    "on-tertiary": "#ffffff",
+                    "outline": "#717974",
+                    "on-background": "#1b1c19",
+                    "on-secondary-container": "#795d0f",
+                    "tertiary-container": "#113903",
+                    "surface-bright": "#fbf9f4",
+                    "tertiary-fixed-dim": "#a4d48d",
+                    "on-surface-variant": "#414845",
+                    "on-primary-fixed": "#002117",
+                    "primary": "#002118",
+                    "surface-variant": "#e4e2dd",
+                    "surface": "#fbf9f4",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#446558",
+                    "on-secondary-fixed-variant": "#5a4300",
+                    "inverse-surface": "#30312e",
+                    "secondary-fixed": "#ffdf9a",
+                    "on-secondary-fixed": "#251a00",
+                    "primary-container": "#16372c",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e4e2dd",
+                    "outline-variant": "#c1c8c3",
+                    "surface-container": "#f0eee9",
+                    "tertiary-fixed": "#bff0a6",
+                    "surface-container-high": "#eae8e3",
+                    "on-tertiary-container": "#77a563",
+                    "secondary": "#765a0b",
+                    "primary-fixed": "#c6ebda",
+                    "on-surface": "#1b1c19",
+                    "on-primary-container": "#7ea192",
+                    "surface-container-low": "#f5f3ee",
+                    "on-tertiary-fixed-variant": "#275018",
+                    "surface-dim": "#dbdad5",
+                    "secondary-fixed-dim": "#e7c26c",
+                    "background": "#fbf9f4",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#2c4d41",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-gap": "120px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "data-mono": ["Inter"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-sm": ["EB Garamond"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500"}],
+                    "data-mono": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .luxury-gradient {
+            background: linear-gradient(180deg, rgba(27, 28, 25, 0.4) 0%, rgba(27, 28, 25, 0) 50%, rgba(27, 28, 25, 0.7) 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Section 1: Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">PT Royale Vanilla</div>
+<div class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#products">Products</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#about">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#quality">Quality</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-caps text-label-caps hover:bg-primary-container transition-all">Request Quote</button>
+</div>
+</nav>
+<!-- Section 1: Hero -->
+<section class="relative h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 luxury-gradient z-10"></div>
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, high-resolution macro photograph of dark, oily Indonesian vanilla beans tied with a rustic gold string. The lighting is low-key and dramatic, emphasizing the rich texture and glossy sheen of the pods. The composition is artistic and minimalist, set against a deep charcoal stone background that feels expensive and professional." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD5aLaV3Gx6LdgfQhOTzRW1UugMM9RLlfFxTnRckClzUu_ZNMqo7r09JDon5GDS43-bN0NYc4N22Lp7_cq--mm6XtkwhsKMZx_MpshhHP921FRv1C4LnUmRzoU9YY6ARAK1a0MCKwBP7amjOz5NSt_WvT4dsNkhmEmjRCYZmlsjop8wuEfoOMYuxceSimCB2EC7Rnq8Q-Ka5kQf3D8n7Z-RlKa2WmBqhb2Es-LIsfq9kZrktl62tkklAYQ_hUu59qb82KY7F-Nn-mDp')"></div>
+</div>
+<div class="relative z-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-secondary-container mb-4 block tracking-[0.3em]">ESTABLISHED ORIGINS</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary mb-8 leading-tight">Premium Indonesian Vanilla, Trusted by Global Manufacturers</h1>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary text-on-secondary px-8 py-4 font-label-caps text-label-caps tracking-widest hover:bg-secondary-fixed transition-colors">REQUEST QUOTATION</button>
+<button class="border border-on-primary text-on-primary px-8 py-4 font-label-caps text-label-caps tracking-widest hover:bg-on-primary hover:text-primary transition-colors">DOWNLOAD CATALOGUE</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Trust Indicators -->
+<section class="bg-primary-container text-on-primary-container py-12">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center md:text-left">
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps opacity-60">GLOBAL LOGISTICS</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">Export Ready</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps opacity-60">BATCH SECURITY</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">Consistent Supply</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps opacity-60">CERTIFICATION</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">ISO 22000</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps opacity-60">PURITY RATE</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">100% Traceable</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Why Royale Vanilla -->
+<section class="py-section-gap" id="about">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid md:grid-cols-2 gap-gutter items-center">
+<div class="relative aspect-square">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-surface-container-highest -z-10"></div>
+<img class="w-full h-full object-cover shadow-2xl" data-alt="A documentary-style image of an Indonesian vanilla farmer carefully hand-pollinating a delicate vanilla orchid in a lush, dappled-light plantation. The focus is sharp on the intricate flower and the weathered, expert hands. The colors are natural greens and soft whites, reflecting a professional yet organic agricultural atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZe3iiWKDh1-2CF-SRolyCOt5b-inLm0cqvVCde03NdgH3DkKkW7nnk_vgY49XpFH01qKjoKWt38-7K2YOHSEzPq6urnNYWOX27llqMiva4PvRxdcdy2z9ERCyuRfiiACGV2F5sOOMNnefvh94grDDqRVQ5K_b8hVxNkH8ja0F35ODYxSDK1pz6rJsCOcBPKkUJzdcfz7vg14xucUCoaEXmA2cX2pdF3tjI5FV052VY2ykhk2fFX2VMDyRhtZFfFX4u-j7cPgRTbBj"/>
+</div>
+<div class="flex flex-col gap-6 md:pl-12">
+<span class="font-label-caps text-label-caps text-secondary">OUR PHILOSOPHY</span>
+<h2 class="font-headline-md text-headline-md text-primary">Scientifically Pure. Culturally Rooted.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">We bridge the gap between traditional Indonesian farming wisdom and the precision required by international food science. Our vanilla is harvested at peak maturity and cured using a proprietary slow-aging process that maximizes vanillin content.</p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="w-2 h-2 bg-secondary mt-2 flex-shrink-0"></span>
+<span class="font-body-md text-body-md">Sourced directly from over 200 certified smallholder farmers across Java and Papua.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-2 h-2 bg-secondary mt-2 flex-shrink-0"></span>
+<span class="font-body-md text-body-md">Cold-chain extraction methods that preserve over 250 volatile flavor compounds.</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Section 4: Product Collection -->
+<section class="bg-surface-container-low py-section-gap" id="products">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="max-w-xl">
+<span class="font-label-caps text-label-caps text-secondary">PORTFOLIO</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-2">Precision Vanilla Ingredients</h2>
+</div>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 flex items-center gap-2 hover:opacity-70 transition-opacity" href="#">
+                    VIEW TECHNICAL SPECS <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface group cursor-pointer overflow-hidden border border-outline-variant/30 hover:border-primary transition-all duration-500">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A top-down view of Planifolia Vanilla Beans neatly arranged on a white ceramic surface. The beans are dark, supple, and oily, reflecting light softly. The style is clean, clinical, and high-end, typical of an ingredient supplier catalog." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOhWI1sZbb4gaRCnu-320_Yri2K8d6qUsfNrNoL5rPN_Joc-yBAMzGlor6w_VkFXQR9yDk_PK7IAf7PJ7o1WFsW2AZOgfGQYOG9pzy0hearlJ_iCHaV0opNBEwCD9P0LnrGIhuUwVIZziZxojMU3B1pvvxpJHOJ5DBnKYlusG_vENla57C0EdPNr-yESeU6_zC8Asy6IXafxkVKjXicluNqPYFX82jx-j990GCkxsBYCC9YVKiRM2egfAqtnVr4EleuMjy4Xzgwk09"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary">Vanilla Beans</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 mb-4">Gourmet Grade A and Extraction Grade B pods.</p>
+<span class="font-label-caps text-label-caps text-secondary group-hover:underline">EXPLORE GRADES</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface group cursor-pointer overflow-hidden border border-outline-variant/30 hover:border-primary transition-all duration-500">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Finely ground, pure vanilla powder in a professional glass laboratory beaker. The powder is dark brown with visible specks of vanilla seeds. The lighting is bright and airy, emphasizing the fine texture and purity of the ingredient." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjTXHLTIlDwZbkzQi9AFHj_Yt3lDjViPUvY6c_3DUeDih4zczwAtv6skl0ioFB_7q6ANTmt9iYBTJvIJ_GOGMZXxo_q97WOS02V3wKlLMmFKfI_F1ICrSxHLVxUtmIylJpQLA6yObBohrBDRdZrsN3Mc4c_FBF82ukANxdr6zES-JPL0gzBPGCoOVchsrkFkJx21EwVohzhdDxP4LVb-7OL6o0g4_v8bBbElm1B2lbWBLyx4kIj7Xnnc2ETrM2pZZyjpk1RIvIsWHz"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary">Vanilla Powder</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 mb-4">100% pure ground pods, no fillers or additives.</p>
+<span class="font-label-caps text-label-caps text-secondary group-hover:underline">VIEW COA</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface group cursor-pointer overflow-hidden border border-outline-variant/30 hover:border-primary transition-all duration-500">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A macro shot of thick, black vanilla bean paste being swirled with a glass rod. Thousands of tiny vanilla seeds are visible. The background is a clean mint green, evoking a sense of freshness and culinary premium quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRMnMOwR96MzkbmFBEFdzASIwUZ_Ds4ddJkpc-HyYKUB0VriXX8L7xvhRfeCXe4TnNchfHHaxcQbfyoWLmHr7UnEnwN7JiZSWzdHbJibdfGN7Hf9UIyUuN8jyCn8AkSMrFuhPXjTKvtelk31gKledc-EHvRGw47DeJxZOVKjzeNKl0jKepfbFAkrumh_CH32zPDe2Re1zguxyK751kpc45QdR0ndwNklp1L5eSbM71auudIR_tc2CjCClLDBWA-bY-bu8zZh5IjSSR"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary">Vanilla Paste</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 mb-4">Seed-infused concentrate for high-end patisserie.</p>
+<span class="font-label-caps text-label-caps text-secondary group-hover:underline">SAMPLES</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface group cursor-pointer overflow-hidden border border-outline-variant/30 hover:border-primary transition-all duration-500">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A dark amber vanilla extract in a clear dropper bottle, placed next to a vanilla bean. The sunlight passes through the liquid, showing a rich, clear mahogany color. Modern, minimalist editorial photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsruR3Key6BD0jPooPXKNIEE1-KwxlIPmVZU4uHoDDLNQfMzfDGY41xuY0Rp6gIuIntC7IitQpT13-IgMDJLPtFRZVRpFlE2-JPTPKD6J62YzSIaduRiYlhhfALd0_jZi54zq1-SR9ZX2t6k1aRUlUVEnz5TodY2Sk5nGRwtcUsLeUKC1Vv96qWkzcUpspLB5zK2U7JIWDEfclwqYzYqdabqDVProknqfzXIZw9d3soTs52qfx76d2byekVEil6nqwxdvlax35oF-J"/>
+</div>
+<div class="p-6">
+<h3 class="font-headline-sm text-headline-sm text-primary">Vanilla Extract</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 mb-4">Dual-fold and single-fold aqueous-alcohol extracts.</p>
+<span class="font-label-caps text-label-caps text-secondary group-hover:underline">CUSTOM FOLDS</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Product Grades Table -->
+<section class="py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-12">
+<span class="font-label-caps text-label-caps text-secondary">SPECIFICATIONS</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-2">Technical Standards</h2>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="border-b border-primary/20">
+<th class="text-left py-4 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Grade</th>
+<th class="text-left py-4 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Length</th>
+<th class="text-left py-4 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Moisture</th>
+<th class="text-left py-4 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Vanillin Content</th>
+<th class="text-left py-4 font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Best Application</th>
+</tr>
+</thead>
+<tbody class="font-body-md">
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-low transition-colors">
+<td class="py-6 font-semibold">Gourmet (Grade A)</td>
+<td class="py-6">15cm - 20cm</td>
+<td class="py-6">30% - 35%</td>
+<td class="py-6">1.8% - 2.4%</td>
+<td class="py-6"><span class="bg-tertiary-fixed text-on-tertiary-fixed px-2 py-1 text-[10px] font-bold rounded uppercase">Fine Dining</span></td>
+</tr>
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-low transition-colors">
+<td class="py-6 font-semibold">Extraction (Grade B)</td>
+<td class="py-6">12cm - 15cm</td>
+<td class="py-6">20% - 25%</td>
+<td class="py-6">1.5% - 2.0%</td>
+<td class="py-6"><span class="bg-secondary-fixed text-on-secondary-fixed px-2 py-1 text-[10px] font-bold rounded uppercase">Food Industry</span></td>
+</tr>
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-low transition-colors">
+<td class="py-6 font-semibold">Shorts / Cuts</td>
+<td class="py-6">&lt; 10cm</td>
+<td class="py-6">15% - 20%</td>
+<td class="py-6">1.2% - 1.8%</td>
+<td class="py-6"><span class="bg-surface-container-highest text-on-surface-variant px-2 py-1 text-[10px] font-bold rounded uppercase">Industrial Extract</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Section 6: Process Timeline -->
+<section class="bg-primary text-on-primary py-section-gap overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-16">
+<span class="font-label-caps text-label-caps text-primary-fixed opacity-70">SUPPLY CHAIN</span>
+<h2 class="font-headline-md text-headline-md text-on-primary mt-2">Seed to Export Traceability</h2>
+</div>
+<div class="relative grid md:grid-cols-4 gap-8">
+<!-- Timeline Line (Desktop Only) -->
+<div class="hidden md:block absolute top-[28px] left-0 w-full h-[1px] bg-primary-fixed/20 z-0"></div>
+<div class="relative z-10 flex flex-col gap-4">
+<div class="w-14 h-14 rounded-full bg-primary-container border border-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-fixed">potted_plant</span>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary-fixed mb-1 uppercase">Step 01</h4>
+<h3 class="font-headline-sm text-headline-sm mb-2">Sustainable Harvest</h3>
+<p class="font-body-md text-body-md opacity-70">Hand-picked at peak maturity (8-9 months) by our partner farmer collectives.</p>
+</div>
+</div>
+<div class="relative z-10 flex flex-col gap-4">
+<div class="w-14 h-14 rounded-full bg-primary-container border border-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-fixed">science</span>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary-fixed mb-1 uppercase">Step 02</h4>
+<h3 class="font-headline-sm text-headline-sm mb-2">Solar Curing</h3>
+<p class="font-body-md text-body-md opacity-70">Tradition meets tech with controlled sun-drying and sweat-curing for 3 months.</p>
+</div>
+</div>
+<div class="relative z-10 flex flex-col gap-4">
+<div class="w-14 h-14 rounded-full bg-primary-container border border-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-fixed">verified_user</span>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary-fixed mb-1 uppercase">Step 03</h4>
+<h3 class="font-headline-sm text-headline-sm mb-2">Quality Audit</h3>
+<p class="font-body-md text-body-md opacity-70">Batch-testing in accredited labs for microbial count and vanillin percentage.</p>
+</div>
+</div>
+<div class="relative z-10 flex flex-col gap-4">
+<div class="w-14 h-14 rounded-full bg-primary-container border border-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-fixed">flight_takeoff</span>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary-fixed mb-1 uppercase">Step 04</h4>
+<h3 class="font-headline-sm text-headline-sm mb-2">Global Logistics</h3>
+<p class="font-body-md text-body-md opacity-70">Vacuum-packed sealing and temperature-controlled shipping worldwide.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 7: Quality Standards Badge Grid -->
+<section class="py-16 bg-surface-container-highest" id="quality">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-wrap justify-center gap-12 grayscale opacity-50 hover:grayscale-0 transition-all duration-500 items-center">
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-4xl">eco</span>
+<span class="font-label-caps text-label-caps">ORGANIC CERTIFIED</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-4xl">inventory</span>
+<span class="font-label-caps text-label-caps">ISO 22000</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-4xl">restaurant</span>
+<span class="font-label-caps text-label-caps">HACCP COMPLIANT</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-4xl">public</span>
+<span class="font-label-caps text-label-caps">FAIR TRADE</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-4xl">done_all</span>
+<span class="font-label-caps text-label-caps">FDA REGISTERED</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 8: Sustainability -->
+<section class="py-section-gap overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row gap-gutter items-center">
+<div class="md:w-1/2">
+<span class="font-label-caps text-label-caps text-secondary">SOCIAL IMPACT</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-2 mb-6">Empowering the Indonesian Heartlands</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">Our success is built on the well-being of our farmers. We provide fair-trade pricing, health insurance, and sustainable agriculture training to over 500 households in rural Indonesia.</p>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-4">
+<span class="text-3xl font-display-lg text-primary">500+</span>
+<p class="font-label-caps text-label-caps">Partner Farmers</p>
+</div>
+<div class="bg-surface-container-low p-4">
+<span class="text-3xl font-display-lg text-primary">12k+</span>
+<p class="font-label-caps text-label-caps">Trees Planted</p>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 grid grid-cols-2 gap-4">
+<img class="w-full h-80 object-cover mt-8" data-alt="A candid, warm-toned photograph of a group of Indonesian farmers sharing a meal in a vanilla grove. The atmosphere is joyful and communal. The image is captured with a shallow depth of field, giving it a premium editorial feel that highlights human connection over industrial production." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHYPF84BlX6HC2uEs54dILA_vFyIg5MtzEps7mVAGXvbM1D4to0wqraqhyBhaTulbuOyFd4fraTlxWnYRb6wBKYr6GBW7oVomkue-b4mwRFeHA46zM8bzQPU_LPccs53rPFtqMsury3FAdoXtWSY0kyWgeCOpS34qE4XugeHTpffZ4KMfZDMosk76lYObSzxPIDqC-eOWsUtfp-HcGeoLUjGUWKXMVhALmAUEdRvbKGsgCWjX9JQDv7XklJPUyG_luM2cYe3I0XIBb"/>
+<img class="w-full h-80 object-cover" data-alt="A close-up shot of an elderly farmer's hands holding a handful of freshly harvested green vanilla beans. The lighting is soft morning sun, highlighting the texture of the skin and the vibrant green of the pods. This image communicates authenticity, heritage, and care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZpL_bIjMcCfB0a8ofbTobw3ZQY0cNjsGTFlH2mQTr2vFb0olHQdJjCRWN4jFBDrQ2t_7WG0ArQScTyoqh3wMGA5bcGlPchO0N6YHnG2kua5-xd2bYvtB8cziJtYFVmdsrsvljbXmugLP_wN88h9wU2ZuBmCL0TirFDFNBeFEZd91HuVDT-GREPPL0WUsIBCEDJtaEG48ApUjyN4ina2aD7PBCwt4B0CaYdjK855sk21l2CrA5Zd-G0hO6Mb1Nf49DPCcdDyHNDGRc"/>
+</div>
+</div>
+</section>
+<!-- Section 9: Export Map -->
+<section class="bg-primary-container text-on-primary-container py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid md:grid-cols-3 gap-12 items-center">
+<div class="md:col-span-1">
+<span class="font-label-caps text-label-caps text-on-primary-container/60">GLOBAL REACH</span>
+<h2 class="font-headline-md text-headline-md text-on-primary mt-2 mb-6">Connecting Indonesia to the World</h2>
+<ul class="space-y-6">
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">location_on</span>
+<div>
+<h4 class="font-semibold">Direct Shipping</h4>
+<p class="text-sm opacity-70">Major ports: Jakarta, Surabaya, Belawan.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">timer</span>
+<div>
+<h4 class="font-semibold">Lead Times</h4>
+<p class="text-sm opacity-70">7-14 days for Asia, 21-30 days for EU/Americas.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">shield_lock</span>
+<div>
+<h4 class="font-semibold">Compliance</h4>
+<p class="text-sm opacity-70">Full customs documentation and Phytosanitary Certificates.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="md:col-span-2 relative h-[400px] bg-surface-container-highest/10 border border-on-primary-container/10 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A sophisticated, minimalist world map graphic styled with thin gold lines against a deep forest green background. Glowing pulse points indicate Jakarta, Amsterdam, New York, and Tokyo, with subtle arc lines connecting them to represent global trade routes. The design is elegant, modern, and conveys a high-tech logistics capability." data-location="Indonesia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwAlidVSK89_ny-fJWG9k44_QJkgVwySbMAT1mVJpFsxeu96h9Xm5HnTsOJaz6hZianIHIQ9fBd1Xi5QT9uThXs_lAI3z26TVM4qd-QkVxhyzG1QPIZg6K-QxO5cYeHUg9cZsHBPd-qi_HU_k0XPhzfKY6-Of4rtlq7MDvU9UZGloS1sUGEZBo_P0js7nnyBnIJWrc63imdgj2IUe0KZv0-eUHlVKllCokS_GrcgptiVVSywowWgvioYmrR1SzjVQlMmhml7HZD3kR"/>
+<div class="absolute bottom-4 left-4 bg-primary p-4 border border-on-primary-container/20">
+<p class="text-xs font-label-caps uppercase tracking-widest text-primary-fixed">Active Exports</p>
+<p class="text-xl font-headline-sm">42 Countries</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 10: FAQ Accordion -->
+<section class="py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto max-w-3xl">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-secondary">SUPPORT</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-2">Frequently Asked Questions</h2>
+</div>
+<div class="space-y-4">
+<!-- FAQ Item 1 -->
+<div class="border border-outline-variant/30">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="this.nextElementSibling.classList.toggle('hidden')">
+<span class="font-semibold text-primary">What is the minimum order quantity (MOQ)?</span>
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+<div class="hidden p-6 pt-0 text-on-surface-variant font-body-md">
+                        For air freight samples, our MOQ is 1kg. For standard maritime export contracts, we typically start at 50kg per batch to ensure logistics efficiency.
+                    </div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="border border-outline-variant/30">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="this.nextElementSibling.classList.toggle('hidden')">
+<span class="font-semibold text-primary">Do you provide COA and MSDS documents?</span>
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+<div class="hidden p-6 pt-0 text-on-surface-variant font-body-md">
+                        Yes, every shipment includes a Certificate of Analysis (COA) from an independent third-party lab and a full Material Safety Data Sheet (MSDS).
+                    </div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="border border-outline-variant/30">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="this.nextElementSibling.classList.toggle('hidden')">
+<span class="font-semibold text-primary">Can you customize extraction concentrations?</span>
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+<div class="hidden p-6 pt-0 text-on-surface-variant font-body-md">
+                        We offer standard 1-fold, 2-fold, and 10-fold extracts. Custom concentrations can be formulated for bulk annual contracts exceeding 500 liters.
+                    </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 11: Contact Split -->
+<section class="py-section-gap bg-surface-container" id="contact">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid md:grid-cols-2 gap-gutter">
+<div class="bg-primary p-12 text-on-primary">
+<span class="font-label-caps text-label-caps text-primary-fixed opacity-70">GET IN TOUCH</span>
+<h2 class="font-headline-md text-headline-md mt-2 mb-8">Discuss Your Manufacturing Needs</h2>
+<div class="space-y-8">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">mail</span>
+<div>
+<p class="font-label-caps text-xs opacity-60">GENERAL INQUIRIES</p>
+<p class="text-lg">export@royalevanilla.id</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">phone_iphone</span>
+<div>
+<p class="font-label-caps text-xs opacity-60">SALES HOTLINE</p>
+<p class="text-lg">+62 21 555 8890</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary-fixed">location_on</span>
+<div>
+<p class="font-label-caps text-xs opacity-60">HEADQUARTERS</p>
+<p class="text-lg">Sudirman Central Business District, Jakarta, Indonesia</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface p-12 shadow-sm">
+<form class="space-y-6">
+<div class="grid grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">FULL NAME</label>
+<input class="border-0 border-b border-outline focus:ring-0 focus:border-primary bg-transparent py-2" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">COMPANY</label>
+<input class="border-0 border-b border-outline focus:ring-0 focus:border-primary bg-transparent py-2" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">WORK EMAIL</label>
+<input class="border-0 border-b border-outline focus:ring-0 focus:border-primary bg-transparent py-2" type="email"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">INTERESTED PRODUCT</label>
+<select class="border-0 border-b border-outline focus:ring-0 focus:border-primary bg-transparent py-2">
+<option>Vanilla Beans (Grade A)</option>
+<option>Vanilla Beans (Grade B)</option>
+<option>Vanilla Powder</option>
+<option>Vanilla Extract</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">MESSAGE / QUOTE SPECIFICS</label>
+<textarea class="border-0 border-b border-outline focus:ring-0 focus:border-primary bg-transparent py-2" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 font-label-caps text-label-caps tracking-widest hover:bg-primary-container transition-colors" type="submit">SUBMIT INQUIRY</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary w-full">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="flex flex-col gap-6">
+<div class="font-headline-sm text-headline-sm text-on-primary">PT Royale Vanilla</div>
+<p class="font-body-md text-body-md opacity-70">Indonesia's leading boutique vanilla exporter, serving the world's most discerning flavor houses since 2012.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-secondary-fixed">PRODUCTS</h4>
+<div class="flex flex-col gap-2 opacity-70 font-body-md">
+<a class="hover:text-on-primary transition-colors" href="#">Vanilla Beans</a>
+<a class="hover:text-on-primary transition-colors" href="#">Vanilla Powder</a>
+<a class="hover:text-on-primary transition-colors" href="#">Vanilla Extract</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-secondary-fixed">RESOURCES</h4>
+<div class="flex flex-col gap-2 opacity-70 font-body-md">
+<a class="hover:text-on-primary transition-colors" href="#">TDS Downloads</a>
+<a class="hover:text-on-primary transition-colors" href="#">COA Portal</a>
+<a class="hover:text-on-primary transition-colors" href="#">Privacy Policy</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-caps text-label-caps text-secondary-fixed">NEWSLETTER</h4>
+<p class="text-xs opacity-70">Get monthly market reports on Indonesian vanilla crop yields.</p>
+<div class="flex">
+<input class="bg-primary-container border-0 focus:ring-0 text-on-primary p-2 w-full" placeholder="Email Address" type="email"/>
+<button class="bg-secondary text-on-secondary px-4"><span class="material-symbols-outlined">send</span></button>
+</div>
+</div>
+</div>
+<div class="border-t border-on-primary/10 py-6 text-center opacity-50 font-label-caps text-[10px]">
+            © 2024 PT ROYALE VANILLA INDONESIA. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+<script>
+        // Simple scroll behavior for nav
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body></html>
